@@ -168,7 +168,55 @@ node scripts/gbf.js download --only art1
 
 ---
 
-## 7. 授权与使用
+## 7. 上传到 Git / GitHub
+
+git 本身只是工具，"上传到 git" 实际是推到托管平台（GitHub / Gitee / GitLab …）。
+
+### 仓库里放什么
+
+`.gitignore` 已处理好，只有轻量文件会进仓库：
+
+| 内容 | 大小 | 是否进仓库 |
+| --- | ---: | --- |
+| `scripts/`、`README.md`、`queries.sql`、`data/schema.json` | < 1 MB | ✅ 进 |
+| `images/` | 24.6 GB | ❌ 忽略 |
+| `db/gbf.db` | 157 MB | ❌ 忽略（超 GitHub 单文件 100 MB 上限） |
+| `csv/` | 122 MB | ❌ 忽略，可随时重建 |
+| `data/cargo/`、`data/*.jsonl` | 165 MB | ❌ 忽略，可随时重抓 |
+
+### 首次推送（GitHub 为例）
+
+1. 在 GitHub 网页右上角 **New repository** 新建空仓库，名字随意（如 `gbf-data`），
+   **不要**勾选 Add README / .gitignore / license（避免和本地冲突）。
+2. 本地执行：
+
+```bash
+cd C:\Users\83920\gbf-data
+git remote add origin https://github.com/<你的用户名>/gbf-data.git
+git push -u origin main
+```
+
+第一次 push 会弹出登录窗口（GitHub 已不再接受账号密码，需用浏览器登录或 Personal Access Token）。
+
+> Gitee 用户把地址换成 `https://gitee.com/<你的用户名>/gbf-data.git` 即可，步骤相同。
+
+### 数据库附件（Release）
+
+157 MB 的数据库不能进普通仓库，走 **Releases** 附件：
+
+1. 仓库页面右侧 **Releases → Draft a new release**
+2. Tag 填 `data-2026-12-16`，标题随意
+3. 把 `dist/gbf-data-db-2026-12-16.zip`（48 MB，含 `gbf.db` + `csv/` + 说明）拖到附件区
+4. Publish release
+
+### 图片为什么不在仓库里
+
+24.6 GB 远超 GitHub 单文件 2 GB 的 Release 上限，而且属于 Cygames 版权素材，
+公开托管有被 DMCA 下架的风险。建议只在本地保留；若确实需要异地备份，用私有云盘或自建存储。
+
+---
+
+## 8. 授权与使用
 
 - 站点文字内容：CC BY-SA（详见 gbf.wiki）。
 - **游戏美术、音频、数据版权归 Cygames 所有**，本库仅供个人离线查询与研究，
