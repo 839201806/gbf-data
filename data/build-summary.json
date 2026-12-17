@@ -1,0 +1,227 @@
+[
+  {
+    "table": "advyrnture_gear",
+    "rows": 1,
+    "cols": 18
+  },
+  {
+    "table": "advyrnture_pals",
+    "rows": 0,
+    "cols": 9
+  },
+  {
+    "table": "art",
+    "rows": 708,
+    "cols": 14
+  },
+  {
+    "table": "artifacts",
+    "rows": 35,
+    "cols": 27
+  },
+  {
+    "table": "bullets",
+    "rows": 116,
+    "cols": 20
+  },
+  {
+    "table": "character_ougi",
+    "rows": 1266,
+    "cols": 15
+  },
+  {
+    "table": "character_outfits",
+    "rows": 245,
+    "cols": 23
+  },
+  {
+    "table": "character_passives",
+    "rows": 2828,
+    "cols": 20
+  },
+  {
+    "table": "character_ratings",
+    "rows": 1030,
+    "cols": 25
+  },
+  {
+    "table": "character_skills",
+    "rows": 3249,
+    "cols": 23
+  },
+  {
+    "table": "characters",
+    "rows": 1033,
+    "cols": 83
+  },
+  {
+    "table": "class_passives",
+    "rows": 176,
+    "cols": 12
+  },
+  {
+    "table": "class_skill",
+    "rows": 410,
+    "cols": 27
+  },
+  {
+    "table": "classes",
+    "rows": 81,
+    "cols": 22
+  },
+  {
+    "table": "cross_fates",
+    "rows": 101,
+    "cols": 10
+  },
+  {
+    "table": "enemies",
+    "rows": 10504,
+    "cols": 31
+  },
+  {
+    "table": "event_cast",
+    "rows": 2865,
+    "cols": 10
+  },
+  {
+    "table": "event_history",
+    "rows": 818,
+    "cols": 35
+  },
+  {
+    "table": "event_tabs",
+    "rows": 186,
+    "cols": 11
+  },
+  {
+    "table": "facsimile_compatibility",
+    "rows": 1030,
+    "cols": 42
+  },
+  {
+    "table": "fate_tabs",
+    "rows": 1030,
+    "cols": 51
+  },
+  {
+    "table": "furniture",
+    "rows": 2,
+    "cols": 20
+  },
+  {
+    "table": "gbvs_quests",
+    "rows": 163,
+    "cols": 8
+  },
+  {
+    "table": "gbvs_supportskills",
+    "rows": 40,
+    "cols": 7
+  },
+  {
+    "table": "gbvs_weapons",
+    "rows": 308,
+    "cols": 23
+  },
+  {
+    "table": "guides",
+    "rows": 55,
+    "cols": 18
+  },
+  {
+    "table": "holiday_npc_tabs",
+    "rows": 162,
+    "cols": 29
+  },
+  {
+    "table": "holiday_tabs",
+    "rows": 5528,
+    "cols": 26
+  },
+  {
+    "table": "main_quest_tabs",
+    "rows": 67,
+    "cols": 18
+  },
+  {
+    "table": "manatura",
+    "rows": 18,
+    "cols": 20
+  },
+  {
+    "table": "mc_outfits",
+    "rows": 42,
+    "cols": 21
+  },
+  {
+    "table": "npc_characters",
+    "rows": 954,
+    "cols": 22
+  },
+  {
+    "table": "profile_room_items",
+    "rows": 644,
+    "cols": 18
+  },
+  {
+    "table": "reddit_archive",
+    "rows": 2383,
+    "cols": 7
+  },
+  {
+    "table": "rising_rotation",
+    "rows": 294,
+    "cols": 9
+  },
+  {
+    "table": "shields",
+    "rows": 30,
+    "cols": 14
+  },
+  {
+    "table": "sidescroll_quotes",
+    "rows": 1015,
+    "cols": 40
+  },
+  {
+    "table": "summons",
+    "rows": 429,
+    "cols": 150
+  },
+  {
+    "table": "trophies",
+    "rows": 3988,
+    "cols": 23
+  },
+  {
+    "table": "trophy_events",
+    "rows": 199,
+    "cols": 13
+  },
+  {
+    "table": "weapon_skills",
+    "rows": 7883,
+    "cols": 18
+  },
+  {
+    "table": "weapon_sm_skills",
+    "rows": 2124,
+    "cols": 22
+  },
+  {
+    "table": "weapons",
+    "rows": 3086,
+    "cols": 126
+  },
+  {
+    "table": "images",
+    "rows": 204383,
+    "cols": 10
+  },
+  {
+    "table": "file_refs",
+    "rows": 28885,
+    "cols": 5
+  }
+]

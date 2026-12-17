@@ -1,0 +1,29 @@
+# ---- 不要提交到 git 的内容 ----
+
+# 24.6 GB 游戏美术/音频，任何普通 git 仓库都放不下，也不应公开分发
+images/
+
+# 本地数据库 157 MB，超过 GitHub 单文件 100 MB 硬上限
+db/
+
+# 122 MB 生成物，随时可用 `node scripts/gbf.js build` 重新生成
+csv/
+
+# 165 MB 抓取暂存文件
+data/cargo/
+data/*.jsonl
+data/refs-gaps.json
+data/download-failures.tsv
+
+# 下载中的临时文件
+*.part
+
+# 打好的发布包
+dist/
+
+# 编辑器 / 系统
+node_modules/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

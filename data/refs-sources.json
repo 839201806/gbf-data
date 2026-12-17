@@ -1,0 +1,98 @@
+{
+  "advyrnture_gear": [
+    "icon"
+  ],
+  "art": [
+    "image"
+  ],
+  "artifacts": [
+    "image",
+    "icon"
+  ],
+  "bullets": [
+    "icon"
+  ],
+  "character_ougi": [
+    "icon"
+  ],
+  "character_outfits": [
+    "art",
+    "art2"
+  ],
+  "character_passives": [
+    "icon"
+  ],
+  "character_skills": [
+    "icon"
+  ],
+  "characters": [
+    "art1",
+    "art1a",
+    "art1b",
+    "art1c",
+    "art2",
+    "art3",
+    "art_ex",
+    "art_bonus",
+    "sprite1",
+    "sprite2",
+    "sprite3"
+  ],
+  "class_passives": [
+    "icon"
+  ],
+  "class_skill": [
+    "icon"
+  ],
+  "enemies": [
+    "icon_m",
+    "icon_s"
+  ],
+  "event_history": [
+    "image"
+  ],
+  "furniture": [
+    "img_m",
+    "img_l",
+    "sprite",
+    "sprite_r"
+  ],
+  "gbvs_quests": [
+    "image"
+  ],
+  "gbvs_supportskills": [
+    "image"
+  ],
+  "gbvs_weapons": [
+    "image"
+  ],
+  "manatura": [
+    "icon"
+  ],
+  "npc_characters": [
+    "art"
+  ],
+  "profile_room_items": [
+    "image",
+    "icon",
+    "icon_jp"
+  ],
+  "shields": [
+    "icon"
+  ],
+  "summons": [
+    "img_full",
+    "img_icon",
+    "img_square",
+    "img_tall"
+  ],
+  "weapon_skills": [
+    "icon"
+  ],
+  "weapons": [
+    "img_full",
+    "img_icon",
+    "img_square",
+    "img_tall"
+  ]
+}
